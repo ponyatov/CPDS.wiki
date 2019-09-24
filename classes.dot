@@ -1,0 +1,16 @@
+digraph {
+    rankdir=LR
+    Frame -> Prim -> Sym
+    Prim -> Str
+    Prim -> Num -> Int -> Hex
+    Int -> Bin
+    Frame -> Cont -> Stack
+    Cont -> Dict
+    Cont -> Queue
+    Cont -> Set
+    Frame -> Active -> VM
+    Active -> Cmd
+    Frame -> IO -> Net
+    Frame -> Meta -> Class
+    Meta -> Fn -> Method
+}
