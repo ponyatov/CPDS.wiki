@@ -7,7 +7,7 @@
 'dponyatov@gmail.com'               `EMAIL  =
 ```
 ```
-? . ?
+? . ? \ dump VM before and after its stack clean
 ```
 ```
 WEB \ run web server interface /Flask/
