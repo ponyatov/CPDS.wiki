@@ -35,4 +35,9 @@ digraph {
     Serial -> SPI
     Periph -> Eth
     Periph -> USB
+    Net -> Protocol -> IP
+    Protocol -> TCP
+    Protocol -> UDP
+    Protocol -> MODBUS
+
 }
