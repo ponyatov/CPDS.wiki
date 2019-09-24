@@ -18,6 +18,6 @@ WEB \ run web server interface /Flask/
 ![](190924_125800.png)
 
 Here we see the minimal system represented as a homoiconic graph data structure:
-* a single VM with few constants, 
-* few executable commands (implemented in Python as a carrier language/runtime) 
-* and a Web server node.
+* a single [[VM]] with few [[Str]]ing and [[Sym]]bol constants, 
+* few executable [[Cmd]] commands (implemented in Python as a carrier language/runtime) 
+* and a [[Web]] server node.
