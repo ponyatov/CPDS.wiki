@@ -1,5 +1,7 @@
 ## module spec
 
+backtick char prefixes [[Sym]]bols which will not be searched in vocabulary, but will be pushed on stack as-is:
+
 ```
 `CPDS                               `MODULE =
 'Copy & Paste Development System'   `TITLE  =
