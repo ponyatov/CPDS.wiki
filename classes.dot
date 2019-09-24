@@ -10,7 +10,29 @@ digraph {
     Cont -> Set
     Frame -> Active -> VM
     Active -> Cmd
-    Frame -> IO -> Net
+    Active -> Seq
+    Cont -> Vect -> Seq
+    Frame -> IO -> Net -> Web
+    Net -> IP
+    Net -> Port
     Frame -> Meta -> Class
     Meta -> Fn -> Method
+    Frame -> Doc -> Font
+    Doc -> Color
+    Meta -> Lang -> C89 -> Cpp
+    Lang -> Syntax -> Lexer
+    Syntax -> Parser
+    Lang -> Python
+    Frame -> HW -> ARCH -> x86 -> amd64
+    ARCH -> MIPS
+    ARCH -> ARM -> Cortex
+    ARCH -> MSP
+    HW -> CPU -> MCU -> MSP430 -> MSP430X -> MSP430F5418
+    MCU -> CortexM -> CortexM0 -> STM32F030 -> STM32F030F4P6
+    HW -> Mem -> RAM
+    Mem -> Flash
+    HW -> Periph -> Serial -> UART
+    Serial -> SPI
+    Periph -> Eth
+    Periph -> USB
 }
