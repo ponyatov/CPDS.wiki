@@ -3,4 +3,4 @@
 
 (c) Dmitry Ponyatov <<dponyatov@gmail.com>> 2019
 
-github: git@github.com:ponyatov/cpds.git
+github: https://github.com/ponyatov/cpds
