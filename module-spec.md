@@ -13,4 +13,4 @@
 WEB \ run web server interface /Flask/
 ```
 
-![](https://photos.app.goo.gl/uJZaHkMmu9BHiJyp8)
+![](190924_125800.png)
