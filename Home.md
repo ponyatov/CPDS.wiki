@@ -5,6 +5,8 @@
 
 github: https://github.com/ponyatov/cpds
 
+#### [[Install]]
+
 ### About
 
 * https://github.com/udexon/SAIGON/issues/1
